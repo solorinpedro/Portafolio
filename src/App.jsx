@@ -8,7 +8,6 @@ import {
   Briefcase,
   Download,
   CheckCircle2,
-  Linkedin,
   Server
 } from 'lucide-react';
 
@@ -22,7 +21,6 @@ const portfolioData = {
   role: "IT Support Specialist | Cybersecurity | Fraud Detection | Data Analyst ",
   rate: "$10.00/hr",
   upworkLink: "https://www.upwork.com/freelancers/~01d87a1c4a506cc67d?mp_source=share",
-  linkedin: "https://www.linkedin.com/in/pedro-solorin/",
   email: "solorinpedro@gmail.com",
   
   // 📸 FOTO: El código ahora busca tu archivo. 
@@ -112,15 +110,6 @@ export default function App() {
           </div>
           <div className="flex items-center gap-4">
             <a 
-              href={portfolioData.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-slate-400 hover:text-red-500 transition-colors hidden sm:block"
-              aria-label="LinkedIn Profile"
-            >
-              <Linkedin size={20} />
-            </a>
-            <a 
               href={portfolioData.upworkLink}
               target="_blank"
               rel="noopener noreferrer"
@@ -164,7 +153,7 @@ export default function App() {
         </div>
         {/* Foto de perfil */}
         <div className="shrink-0 relative group">
-          <div className="absolute -inset-1 bg-gradient-to-r from-red-600 to-slate-900 rounded-full blur opacity-75 group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
+          <div className="absolute -inset-1 bg-linear-to-r from-red-600 to-slate-900 rounded-full blur opacity-75 group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
           <img 
             src={portfolioData.photoUrl} 
             alt={portfolioData.name}
@@ -230,7 +219,7 @@ export default function App() {
         </div>
 
         {/* CONTENIDO TABS */}
-        <div className="min-h-[400px]">
+        <div className="min-h-100">
           {activeTab === 'experience' ? (
             <div className="space-y-6">
               {portfolioData.experience.map((exp) => (
@@ -308,14 +297,6 @@ export default function App() {
               className="px-8 py-4 bg-red-600 hover:bg-red-700 text-white rounded-md font-bold text-lg transition-all flex items-center gap-2 shadow-lg shadow-red-600/20"
             >
               <Briefcase size={20} /> Hire me on Upwork
-            </a>
-            <a 
-              href={portfolioData.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-8 py-4 bg-slate-900 hover:bg-slate-800 text-white rounded-md font-bold text-lg transition-all border border-slate-800 flex items-center gap-2"
-            >
-              <Linkedin size={20} /> Connect on LinkedIn
             </a>
           </div>
           <p className="text-sm text-slate-600">
