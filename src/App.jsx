@@ -49,21 +49,21 @@ const portfolioData = {
   experience: [
     {
       id: 1,
-      role: "Quality Assurance Engineer",
+      role: "Infraestructure Analyst",
       company: "Corporación de Crédito Nordestana",
-      period: "July 2024 - Present",
+      period: "July 2025 - Present",
       achievements: [
-        "Improved defect detection by 40%, reducing production issues across 5+ releases.",
-        "Analyzed 50+ monthly test reports, accelerating bug resolution by 30%.",
-        "Validated access controls/UI workflows for 100+ users, ensuring zero critical failures.",
-        "Optimized QA pipelines/tools, increasing test accuracy by 20% and triage efficiency."
+        "Administration and security management of IT infrastructure using FortiGate (NGFW), including site-to-site VPNs and secure remote access solutions",
+        "Management and maintenance of Windows Server 2019/2022 environments and Active Directory, including users, groups, permissions, and Group Policies (GPOs).",
+        "Implementation of backup, data recovery, and availability monitoring strategies to ensure business continuity and operational reliability.",
+        "Troubleshooting and resolution of network, authentication, and performance-related incidents, as well as maintaining infrastructure documentation and technical procedures."
       ]
     },
     {
       id: 2,
       role: "Fraud Monitoring & Prevention Analyst",
       company: "Asociación de Ahorros y Préstamos",
-      period: "August 2023 - August 2024",
+      period: "August 2024 - July 2025",
       achievements: [
         "Analyzed 400+ daily logs, detecting threats in real-time and reducing response time by 40%.",
         "Conducted vulnerability scans, remediating 95% issues within compliance deadlines.",
@@ -75,7 +75,7 @@ const portfolioData = {
       id: 3,
       role: "IT Support Specialist",
       company: "Miguel Reyna y Asociados S.R.L.",
-      period: "April 2024 - July 2025",
+      period: "April 2023 - July 2024",
       achievements: [
         "Supported 100+ users, resolving issues with 95% first-contact rate.",
         "Managed Active Directory accounts, maintaining 100% compliance.",
